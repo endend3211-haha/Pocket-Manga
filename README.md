@@ -1,3 +1,25 @@
+# Pocket Manga (`v2.0.5`) · 포켓 만화 2.0.5
+
+Browse manga in a **3D Coverflow Deck** and read full-screen on **MemoMind Smart Glasses** (`600×350 GRAY_4`) — with crisp `232×280` center covers, distance LOD caching (`-38.1%` transition bytes), zero-signup public relay (`proxy.cors.dev`), and pure button controls.
+
+| Glass 3D Coverflow Deck | Glass Full-Screen Manga Reader |
+| :---: | :---: |
+| ![Glass 3D Coverflow Deck](docs/glass_deck.png) | ![Glass Full-Screen Reader](docs/glass_reader.png) |
+
+## Downloads & Documentation / 다운로드 및 매뉴얼
+
+| Item | File |
+| --- | --- |
+| **Phone Plugin Package** | [`dist/Pocket-Manga-2.0.5.mmpkg`](dist/Pocket-Manga-2.0.5.mmpkg) |
+| **Glass Plugin Package (Mirror v2)** | [`dist/Pocket-Cartridge-Mirror-2/cartridge_mirror.gmp`](dist/Pocket-Cartridge-Mirror-2/cartridge_mirror.gmp) |
+| **User Manual (English PDF)** | [`docs/Pocket-Manga-2.0.5-Manual-EN.pdf`](docs/Pocket-Manga-2.0.5-Manual-EN.pdf) |
+| **사용 설명서 (Korean PDF)** | [`docs/Pocket-Manga-2.0.5-Manual-KO.pdf`](docs/Pocket-Manga-2.0.5-Manual-KO.pdf) |
+| **Plugin Intro Video (720p H.264 MP4)** | [`media/Pocket-Manga-2.0.5-Intro.mp4`](media/Pocket-Manga-2.0.5-Intro.mp4) |
+
+![Smartphone Companion UI](docs/phone_ui.png)
+
+---
+
 # 포켓 만화 2.0.5 공유 자료
 
 다른 PC에서도 소스를 수정·검증·패키징하고 휴대폰/안경에 적용할 수 있는 자료입니다.
